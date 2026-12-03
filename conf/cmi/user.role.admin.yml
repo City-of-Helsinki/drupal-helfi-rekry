@@ -168,6 +168,7 @@ permissions:
   - 'revert page revisions'
   - 'schedule publishing of nodes'
   - 'send hakuvahti broadcast'
+  - 'send sentry feedback'
   - 'set announcement published on date'
   - 'set landing_page published on date'
   - 'set page published on date'
