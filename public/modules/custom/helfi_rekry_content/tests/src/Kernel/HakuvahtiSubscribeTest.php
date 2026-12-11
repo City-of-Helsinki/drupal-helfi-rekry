@@ -31,13 +31,14 @@ class HakuvahtiSubscribeTest extends HelfiMediaKernelTestBase {
    */
   protected static $modules = [
     'text',
+    'text_with_summary',
     'node',
     'taxonomy',
     'options',
     'readonly_field_widget',
     'helfi_hakuvahti',
     'helfi_rekry_content',
-    'text',
+    'filter',
     'pathauto',
     'token',
     'path_alias',
