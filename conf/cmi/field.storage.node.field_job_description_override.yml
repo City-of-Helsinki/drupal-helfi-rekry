@@ -4,13 +4,13 @@ status: true
 dependencies:
   module:
     - node
-    - text
+    - text_with_summary
 id: node.field_job_description_override
 field_name: field_job_description_override
 entity_type: node
 type: text_with_summary
 settings: {  }
-module: text
+module: text_with_summary
 locked: false
 cardinality: 1
 translatable: true
