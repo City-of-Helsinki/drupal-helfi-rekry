@@ -37,7 +37,7 @@ class HakuvahtiSubscribeTest extends HelfiMediaKernelTestBase {
     'readonly_field_widget',
     'helfi_hakuvahti',
     'helfi_rekry_content',
-    'text',
+    'filter',
     'pathauto',
     'token',
     'path_alias',
