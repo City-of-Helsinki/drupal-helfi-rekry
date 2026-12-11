@@ -31,6 +31,7 @@ class HakuvahtiSubscribeTest extends HelfiMediaKernelTestBase {
    */
   protected static $modules = [
     'text',
+    'text_with_summary',
     'node',
     'taxonomy',
     'options',
