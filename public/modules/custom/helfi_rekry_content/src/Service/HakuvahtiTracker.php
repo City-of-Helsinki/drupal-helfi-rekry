@@ -470,7 +470,7 @@ class HakuvahtiTracker {
    */
   private function translateString(string $string, string $language): string {
     $context = fn($context) => ['langcode' => $language, 'context' => "Search filter option: $context"];
-    $translatedString = match(TRUE) {
+    $translatedString = match (TRUE) {
       $string == 'eastern' => $this->t('Eastern area', [], $context('Eastern area')),
       $string == 'central' => $this->t('Central area', [], $context('Central area')),
       $string == 'southern' => $this->t('Southern area', [], $context('Southern area')),
