@@ -30,6 +30,8 @@ class HakuvahtiSubscribeTest extends HelfiMediaKernelTestBase {
    * {@inheritdoc}
    */
   protected static $modules = [
+    'diff',
+    'helfi_api_base',
     'text',
     'text_with_summary',
     'node',
