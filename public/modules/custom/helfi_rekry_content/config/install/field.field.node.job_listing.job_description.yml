@@ -6,7 +6,7 @@ dependencies:
     - field.storage.node.job_description
     - node.type.job_listing
   module:
-    - text
+    - text_with_summary
 id: node.job_listing.job_description
 field_name: job_description
 entity_type: node
