@@ -29,6 +29,7 @@ final class JobPostingBuilderTest extends RekryKernelTestBase {
     'node',
     'field',
     'text',
+    'filter',
     'datetime',
     'taxonomy',
   ];
