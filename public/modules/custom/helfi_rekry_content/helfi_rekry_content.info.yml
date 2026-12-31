@@ -7,6 +7,7 @@ dependencies:
   - 'drupal:editor'
   - 'drupal:language'
   - 'drupal:taxonomy'
+  - 'drupal:text_with_summary'
   - 'helfi_platform_config:helfi_platform_config'
 package: HELfi
 'interface translation project': helfi_rekry_content

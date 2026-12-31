@@ -7,7 +7,7 @@ dependencies:
     - node.type.job_listing
   module:
     - disable_field
-    - text
+    - text_with_summary
 third_party_settings:
   disable_field:
     add_disable: none
